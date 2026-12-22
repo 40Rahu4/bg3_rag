@@ -1,0 +1,362 @@
+[
+  {
+    "id": "F01",
+    "text": "Legendary Action: Weird Magic Surge is a passive feature available to Ethel in Honour mode, which lets her use the legendary action Weird Magic Surge immediately after a spell is cast. A higher level spell will produce more illusory duplicates. Description Once per round, Auntie Ethel can spend a Legendary Action to summon more illusory duplicates and shuffle herself among them after a spell is cast. A higher level spell will result in more illusory duplicates being summoned. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Weird Magic Surge — https://bg3.wiki/wiki/Legendary_Action:_Weird_Magic_Surge",
+    "text_ru": "Тётушка Этель (Auntie Ethel), карга. На сложности «Доблесть» после применения заклинания она может потратить легендарное действие Weird Magic Surge: призывает иллюзорных двойников и перемешивается с ними. Чем выше уровень заклинания, тем больше копий появляется. Срабатывает один раз за раунд; легендарное действие восстанавливается в начале раунда."
+  },
+  {
+    "id": "F02",
+    "text": "Legendary Action: Leaping Static is a passive feature available to Bernard in Honour mode. It lets Bernard use the legendary action Leaping Static as a reaction to being attacked. Description Once per round, Bernard can spend a Legendary Action to immediately launch Leaping Static at a foe after being attacked. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Leaping Static — https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static",
+    "text_ru": "Бернард (Bernard), автоматон. На «Доблести» его легендарная реакция Leaping Static позволяет немедленно атаковать противника после того, как Бернард подвергся атаке. Доступна один раз за раунд и восстанавливается в начале каждого раунда."
+  },
+  {
+    "id": "F03",
+    "text": "Legendary Action: Shredding Scales is a passive feature available to the Bulette in Honour Mode. Description Once per turn, the Bulette can spend a Legendary Action to use Shredding Scales after being hit if its Diamond Scales are active. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Shredding Scales — https://bg3.wiki/wiki/Legendary_Action:_Shredding_Scales",
+    "text_ru": "Буллит (Bulette), Подземье. Легендарное действие Shredding Scales позволяет ответить на попадание, пока активна алмазная чешуя Diamond Scales. В описании указано одно применение за ход; легендарные действия восстанавливаются в начале раунда."
+  },
+  {
+    "id": "F04",
+    "text": "Legendary Action: Devoted Galvanism is a passive feature used by Dror Ragzlin in Honour mode that lets him use Galvanise nearby allies when they are attacked. Description Once per round when an enemy targets their ally with an ability, Dror Ragzlin can use a Legendary Action to Galvanise Absolutists within 5 m (17 ft), granting them Action Surge. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Devoted Galvanism — https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism",
+    "text_ru": "Дрор Разглин (Dror Ragzlin). На «Доблести» Devoted Galvanism срабатывает, когда враг применяет способность к своему союзнику. Разглин может раз за раунд дать абсолютистам в радиусе 5 м способность Action Surge, дающую дополнительное действие. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F05",
+    "text": "Legendary Action: Adamantine Reverberation is a legendary action passive feature available to Grym in Honour mode. Once per turn when struck by an attack, Grym reverberates, granting 10 temporary hit points and doubled movement speed until the temporary hit points are depleted. Description Once per round, Grym can use its Legendary Action to Reverberate when it is struck, doubling its movement and granting it 10 temporary hit points. Losing these temporary hit points triggers a shockwave that knocks targets back 4 m (13 ft) and deals 4d8 Thunder damage. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Adamantine Reverberation — https://bg3.wiki/wiki/Legendary_Action:_Adamantine_Reverberation",
+    "text_ru": "Грим (Grym), страж Адамантиновой кузни. На «Доблести» попадание активирует Adamantine Reverberation: Грим получает 10 временных очков здоровья и удвоенную скорость. Когда эти очки исчезают, ударная волна наносит 4d8 урона громом и отбрасывает цели на 4 м. В основном описании указано одно применение за раунд, а во вводном абзаце — за ход; ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F06",
+    "text": "Legendary Action: Psionic Visage is a legendary passive feature available to Nere in Honour mode. When attacked, Nere can cast Psionic Visage to protect himself from Physical damage with 3 psionic copies of himself. Description Once per round, Nere can use his Legendary Action to cast Psionic Visage on himself when attacked. When he is attacked, Nere's summoned visages will Detonate. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Psionic Visage — https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage",
+    "text_ru": "Нере (Nere). На «Доблести» при атаке на него он может раз за раунд вызвать три псионические копии (Psionic Visage), защищающие от физического урона. При последующей атаке по Нере копия взрывается. Легендарное действие восстанавливается в начале раунда."
+  },
+  {
+    "id": "F07",
+    "text": "Legendary Action: Call Consort is a passive feature available to the Owlbear mother in her nest in Honour mode. It gives her access to Call Consort to call her mate, who has the same base stats and can use Vengeful Father. Description Once per combat, the Owlbear mother can spend a Legendary Action to summon her mate when she is attacked. Although Legendary Actions normally restore at the start of each round, this one may only be used once.",
+    "source": "BG3 Wiki — Legendary Action: Call Consort — https://bg3.wiki/wiki/Legendary_Action:_Call_Consort",
+    "text_ru": "Мать медвесыча (Owlbear mother), медвесыч. Легендарное действие Call Consort на «Доблести» позволяет призвать своего самца, когда её атакуют. Самец имеет такие же базовые характеристики и способность Vengeful Father. Призыв доступен только один раз за бой."
+  },
+  {
+    "id": "F08",
+    "text": "Legendary Action: Gossamer Tomb is a passive feature available to the Phase Spider Matriarch in Honour mode, that lets her entomb in web a creature attacking one of her spiderlings. Description Once per round if her offspring is attacked, the Phase Spider Matriarch can spend a Legendary Action to use Gossamer Tomb. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Gossamer Tomb — https://bg3.wiki/wiki/Legendary_Action:_Gossamer_Tomb",
+    "text_ru": "Матриарх фазовых пауков (Phase Spider Matriarch). На «Доблести» раз за раунд при атаке на её потомство матриарх может заключить нападающего в паутину с помощью Gossamer Tomb. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F09",
+    "text": "Legendary Action: Ocular Nightmare is a passive feature available to the Spectator, that lets it use a legendary action to attack all creatures nearby with eye beams. Description After accumulating five Paranoid Dreams, the Spectator will spend a Legendary Action to cast Ocular Nightmare.",
+    "source": "BG3 Wiki — Legendary Action: Ocular Nightmare — https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare",
+    "text_ru": "Зритель, наблюдатель (Spectator). Легендарное действие Ocular Nightmare обрушивает лучи глаз на окружающих существ после накопления пяти зарядов состояния Paranoid Dreams."
+  },
+  {
+    "id": "F10",
+    "text": "Legendary Action: Mind-Claw of Tu'narath is a passive feature affecting Ch'r'ai W'wargaz on Honour mode. It allows him to use a Legendary action to summons a deadly psionic blade in response to the inquisitor or an ally being attacked. Description Twice per round, Inquisitor W'wargaz can spend a Legendary Action to summon a Mind-Claw of Tu'narath after he or his allies are struck. When the claw strikes, W'wargaz may Mindsteal Link with a target not already affected by this condition. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Mind-Claw of Tu'narath — https://bg3.wiki/wiki/Legendary_Action:_Mind-Claw_of_Tu%27narath",
+    "text_ru": "Инквизитор гитьянки Ч'рай В'варгаз (Ch'r'ai W'wargaz). На «Доблести» дважды за раунд после попадания по нему или союзнику может призвать псионический клинок Mind-Claw of Tu'narath. Когда клинок попадает по цели, инквизитор может наложить Mindsteal Link на существо, ещё не имеющее этого состояния. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F11",
+    "text": "Legendary Action: Gaze of the Dead is a passive feature available to Apostle of Myrkul in Honour Mode that allows him to use a Legendary action to retaliate against an attacker. Description Once per round, Myrkul's Apostle can spend a Legendary Action to cast Gaze of the Dead on a creature when attacked. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Gaze of the Dead — https://bg3.wiki/wiki/Legendary_Action:_Gaze_of_the_Dead",
+    "text_ru": "Апостол Миркула (Apostle of Myrkul). На «Доблести» раз за раунд после атаки на него может ответить атакующему легендарным действием Gaze of the Dead («Взгляд мёртвых»). Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F12",
+    "text": "Legendary Action: The Dead Wastes is a passive feature used by Balthazar that lets him use The Dead Wastes to create a rift that heals undead and damages living creatures. Description Once per round when a creature dies, Balthazar can use his Legendary Action to create a necrotic miasma where it fell that heals Undead 4d6 Hit Points and deals 4d6 Necrotic to living creatures at the start of their turns. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: The Dead Wastes — https://bg3.wiki/wiki/Legendary_Action:_The_Dead_Wastes",
+    "text_ru": "Бальтазар (Balthazar). Легендарное действие The Dead Wastes раз за раунд при смерти существа создаёт некротическую миазму на месте гибели. В начале хода нежить восстанавливает 4d6 здоровья, а живые существа получают 4d6 некротического урона. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F13",
+    "text": "Legendary Action: Spectral Aspect is a passive feature that can grant a special spectral form after being struck. Description Once per round, Balthazar can use his Legendary Action to adopt a Spectral Aspect after being struck. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Spectral Aspect — https://bg3.wiki/wiki/Legendary_Action:_Spectral_Aspect",
+    "text_ru": "Бальтазар (Balthazar). Если по нему попадают, он может раз за раунд потратить легендарное действие и принять призрачную форму Spectral Aspect. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F14",
+    "text": "Legendary Action: Sublimation is a passive feature used by Gerringothe Thorm on Honour Mode. After losing a piece of armour, Gerringothe can use a Legendary action to try to Sublimate a foe. A creature that fails its save against this effect cannot move or take actions, bonus actions, or reactions. Description Once per round, if she loses a piece of armour, Gerringothe Thorm can spend a Legendary Action to try and turn her enemies into gold, incapacitating them for 4 turns.",
+    "source": "BG3 Wiki — Legendary Action: Sublimation — https://bg3.wiki/wiki/Legendary_Action:_Sublimation",
+    "text_ru": "Геррингот Торм (Gerringothe Thorm), сборщица пошлин. На «Доблести» потеря части доспехов позволяет раз за раунд применить Sublimation. При провале спасброска враги превращаются в золото на 4 хода и не могут двигаться, совершать действия, бонусные действия и реакции."
+  },
+  {
+    "id": "F15",
+    "text": "Legendary Action: Fanatic Retaliation is a passive feature available to Kar'niss in Honour mode, which lets him use the legendary action Fanatic Retaliation immediately after one of his spindleweb fanatics is killed. He will target the killer. Description Once per round when a Spindleweb Fanatic is killed, Kar'niss can use a Legendary Action to possibly deal 6d10 Psychic and Silence the attacker. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Fanatic Retaliation — https://bg3.wiki/wiki/Legendary_Action:_Fanatic_Retaliation",
+    "text_ru": "Кар'нисс (Kar'niss), драук. После гибели фанатика Spindleweb Fanatic раз за раунд может ответить убийце легендарным действием Fanatic Retaliation, потенциально нанося 6d10 психического урона и накладывая немоту. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F16",
+    "text": "Legendary Action: Hordestrike is a passive feature available to Ketheric in Honour mode. Description Once per round, Ketheric can spend a Legendary Action to Hordestrike an enemy when it is attacked by one of his minions following Deadly Orders. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Hordestrike — https://bg3.wiki/wiki/Legendary_Action:_Hordestrike",
+    "text_ru": "Кетерик Торм (Ketheric Thorm). Раз за раунд на «Доблести» может применить Hordestrike к врагу, которого ударил приспешник, выполняющий Deadly Orders. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F17",
+    "text": "Legendary Action: Wail of Loss is a passive feature available to Malus Thorm in Honour Mode. Description Once per round, Malus Thorm can use his Legendary Action after being attacked to make every assistant cast Wail of Loss simultaneously. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Wail of Loss — https://bg3.wiki/wiki/Legendary_Action:_Wail_of_Loss",
+    "text_ru": "Малус Торм (Malus Thorm), хирург. На «Доблести» после атаки на него раз за раунд легендарное действие Wail of Loss заставляет всех его помощниц одновременно применить одноимённое заклинание. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F18",
+    "text": "Legendary Action: Grasping Appendage is a legendary action passive feature available to Malus Thorm, that lets him pull an enemy towards him. Description Once per round, Malus Thorm can use his Legendary Action to Grasp a creature and pull it closer. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Grasping Appendage — https://bg3.wiki/wiki/Legendary_Action:_Grasping_Appendage",
+    "text_ru": "Малус Торм (Malus Thorm). Легендарное действие Grasping Appendage даёт возможность раз за раунд притянуть врага ближе. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F19",
+    "text": "Legendary Action: Vengeful Playmate is a passive feature available to Oliver in Honour Mode. Description Once per round, Oliver can spend a Legendary Action to summon The Wasting Quiet in an area after a summoned shadow is slain. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Vengeful Playmate — https://bg3.wiki/wiki/Legendary_Action:_Vengeful_Playmate",
+    "text_ru": "Оливер (Oliver). На «Доблести» после гибели призванной тени может раз за раунд создать область эффекта The Wasting Quiet. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F20",
+    "text": "Legendary Action: Wretched Growth is a unique passive feature available to the Shadow-Cursed Shambling Mound. It allows the creature to gain Legendary Action: Wretched Growth during combat, causing any enemies within 5 m (17 ft) to be inflicted with Wretched Growth. Description If a creature ends its turn within 5 m (17 ft) of the Shambling Mound, it will take 3d10 Necrotic damage and Shadow-Cursed Vines will grow at its feet, possibly Entangling it. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Wretched Growth — https://bg3.wiki/wiki/Legendary_Action:_Wretched_Growth",
+    "text_ru": "Проклятый тенью шамблинг-маунд (Shadow-Cursed Shambling Mound). Wretched Growth поражает тех, кто заканчивает ход в пределах 5 м: существо получает 3d10 некротического урона, а под ногами вырастают проклятые тенью лозы, способные опутать цель. Легендарные действия восстанавливаются в начале раунда."
+  },
+  {
+    "id": "F21",
+    "text": "Legendary Action: Overflowing Brew is a passive feature used by Thisobald Thorm in Honour Mode, which lets him use his legendary action Overflowing Brew. Description Once per round, Thisobald Thorm can use his Legendary Action when his brew is changed by a foe's attack to make it overflow, dealing 3d6 of the corresponding damage type. The overflow also grants his allies +5 bonus to Strength or an additional +1d6 damage of the corresponding damage type. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Overflowing Brew — https://bg3.wiki/wiki/Legendary_Action:_Overflowing_Brew",
+    "text_ru": "Тисобальд Торм (Thisobald Thorm), трактирщик. На «Доблести» раз за раунд, если атака меняет тип варева, Overflowing Brew вызывает перелив и наносит 3d6 соответствующего типа урона. Союзники получают бонус +5 к силе или дополнительный 1d6 такого урона. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F22",
+    "text": "Legendary Action: Soul Sacrifice is a passive feature available to Ch'r'ai Tska'an in Honour mode, which lets her use the legendary action Sacrifice Soul immediately after a humanoid has died. Description Once per round when a humanoid dies, the Ch'r'ai can spend a legendary action to Sacrifice its soul to Vlaakith in return for great power. Once 3 souls have been sacrificed, the Ch'r'ai takes on Vlaakith's Undying Aspect. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Soul Sacrifice — https://bg3.wiki/wiki/Legendary_Action:_Soul_Sacrifice",
+    "text_ru": "Ч'рай Тска'ан (Ch'r'ai Tska'an). Раз за раунд при гибели гуманоида на «Доблести» может принести его душу в жертву Влаакит (Soul Sacrifice). После трёх жертв принимает Vlaakith's Undying Aspect. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F23",
+    "text": "Legendary Action: Blinding Ambush is a passive feature available to Yurgir in Honour mode, that lets him use Blinding Ambush and Watchful Hunt. Description Once per round, Yurgir can spend a Legendary Action to Blinding Ambush a Hunted creature when it attempts to attack or cast a spell. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Blinding Ambush — https://bg3.wiki/wiki/Legendary_Action:_Blinding_Ambush",
+    "text_ru": "Юргир (Yurgir), ортон. Раз за раунд на «Доблести» может применить ослепляющую засаду Blinding Ambush к отмеченному как Hunted существу, если оно собирается атаковать или произнести заклинание. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F24",
+    "text": "Legendary Action: Bhaal's Edict is a passive feature available to the Boon of Bhaal during combat with Orin in Honour mode, provided she is not being duelled alone. Description If Orin has not used her Legendary Action by the end of a round, and Orin is not duelling her opponent alone, the Dread Lord places a creature under Bhaal's Edict. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Bhaal's Edict — https://bg3.wiki/wiki/Legendary_Action:_Bhaal%27s_Edict",
+    "text_ru": "Орин (Orin), благословение Баала Boon of Bhaal. Если к концу раунда Орин не использовала легендарное действие и не дерётся с противником один на один, владыка накладывает на существо указ Баала (Bhaal's Edict). Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F25",
+    "text": "Legendary Action: Vampiric Swarm is a passive feature available to Cazador on Honour Mode. Description Once per round, Cazador can spend a Legendary Action to conjure a Vampiric Swarm. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Vampiric Swarm — https://bg3.wiki/wiki/Legendary_Action:_Vampiric_Swarm",
+    "text_ru": "Казадор (Cazador), вампир. На «Доблести» может раз за раунд призвать вампирский рой Vampiric Swarm с помощью легендарного действия. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F26",
+    "text": "Legendary Action: Tyrannical Branding is a passive feature available to Enver Gortash in Honour Mode that lets him use a Legendary action to retaliate against his attacker. Description Once per round, Gortash can use his Legendary Action to immediately Brand his attacker after being struck. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Tyrannical Branding — https://bg3.wiki/wiki/Legendary_Action:_Tyrannical_Branding",
+    "text_ru": "Энвер Горташ (Enver Gortash). На «Доблести» раз за раунд после попадания может ответно заклеймить атакующего действием Tyrannical Branding. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F27",
+    "text": "Legendary Action: Tu'narath's Embrace is a passive feature used by Har'rak in Honour mode that lets her use Tu'narath's Embrace on nearby allies when they are attacked with an incapacitating condition. Description Once per round, Ch'r'ai Har'rak can spend a Legendary Action to cast Tu'narath's Embrace on an ally to prevent an Incapacitating Condition. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Tu'narath's Embrace — https://bg3.wiki/wiki/Legendary_Action:_Tu%27narath%27s_Embrace",
+    "text_ru": "Ч'рай Хар'рак (Ch'r'ai Har'rak), гитьянки. На «Доблести» может раз за раунд применить Tu'narath's Embrace к союзнику, чтобы предотвратить эффект, лишающий его дееспособности. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F28",
+    "text": "Legendary Action: Torrential Undeath is a passive feature available to Mystic Carrion in Honour Mode. Description Once per turn, Mystic Carrion can use his Legendary Action to release Torrential Undeath at his foes when hit. This grants Undead Guardian Wraiths while haunting other creatures with Wrathful Spirits. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Torrential Undeath — https://bg3.wiki/wiki/Legendary_Action:_Torrential_Undeath",
+    "text_ru": "Мистический Падальщик (Mystic Carrion). На «Доблести» после попадания раз за ход способен применить Torrential Undeath: нежить получает Guardian Wraiths, другие существа оказываются под воздействием Wrathful Spirits. Легендарные действия восстанавливаются в начале раунда."
+  },
+  {
+    "id": "F29",
+    "text": "Legendary Action: Sanguine Lash is a passive feature available to Orin, that lets her use Sanguine Lash after being attacked, or places Bhaal's Edict on a creature if she does not. Although the in-game text does not mention it, Orin will only activate this attack against foes who hit her with melee attacks. Description Once per round, Orin can use her Legendary Action to Sanguine Lash after being attacked. If Orin does not use her Legendary Action in a round and is not dueling her opponent alone, Bhaal's Edict is placed on a creature. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Sanguine Lash — https://bg3.wiki/wiki/Legendary_Action:_Sanguine_Lash",
+    "text_ru": "Орин (Orin). Sanguine Lash — ответ на попадание в ближнем бою, хотя игровое описание этого ограничения не указывает. Раз за раунд она может применить легендарное действие; если Орин не использует его и не сражается один на один, одно существо получает указ Баала. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F30",
+    "text": "This article is about the passive feature used by Orin. For the version used by Sarevok Anchev, see Legendary Action: Murderous Retort (passive feature, Sarevok). Legendary Action: Murderous Retort is a passive feature that lets its user use the Legendary Action Murderous Retort to strike back at attackers. Description Once per round, Orin can use their Legendary Action to immediately strike back at their attacker. If Deathbringer's Legacy is active, they use Deathbringer's Assault instead. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Murderous Retort (passive feature, Orin) — https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(passive_feature,_Orin)",
+    "text_ru": "Орин (Orin). Раз за раунд легендарное действие Murderous Retort позволяет немедленно ударить в ответ на атаку. При активном Deathbringer's Legacy вместо этого применяется Deathbringer's Assault. Ресурс восстанавливается в начале раунда; у Саревока есть отдельная версия."
+  },
+  {
+    "id": "F31",
+    "text": "Legendary Action: Ptarian Dogma is a passive feature available to Ptaris in Honour mode which lets him pacify a foe that strikes him. Description Once per round, after being hit, Ptaris can spend a Legendary Action to surround his attacker in Ptarian Pacifism.",
+    "source": "BG3 Wiki — Legendary Action: Ptarian Dogma — https://bg3.wiki/wiki/Legendary_Action:_Ptarian_Dogma",
+    "text_ru": "Птарис (Ptaris). На «Доблести» раз за раунд после попадания помещает атакующего в состояние Ptarian Pacifism при помощи легендарного действия Ptarian Dogma."
+  },
+  {
+    "id": "F32",
+    "text": "Legendary Action: Beguiling Rebuke is a passive feature available to Raphael while he is not in his Fiendish Ascension form. It lets him expend a legendary action to use Beguiling Rebuke, after he or his allies are attacked. Description Beguile your attacker and its nearby allies, possibly preventing them from attacking you again. Cambions ascended by this cascade deal Hellfire damage, which ignores Resistance and Immunity to Fire damage. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Beguiling Rebuke — https://bg3.wiki/wiki/Legendary_Action:_Beguiling_Rebuke",
+    "text_ru": "Рафаил (Raphael), обычная форма, без Fiendish Ascension. После атаки на него или его союзников Beguiling Rebuke очаровывает нападающего и ближайших союзников последнего, потенциально не давая вновь атаковать Рафаила. В описании указано, что усиленные камбионы наносят урон адским огнём, игнорирующим сопротивление и иммунитет к огню. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F33",
+    "text": "Legendary Action: Soul Ascension is a passive feature available to Raphael while he is in his Fiendish Ascension form. It lets him expend a legendary action to use Soul Ascension, after he or his allies are attacked. Description Raphael can spend a Legendary Action to immediately cast Soul Ascension when he or his allies are attacked. Raphael may use this Legendary Action as many times per round as there are Soul Pillars standing at the start of the round. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Soul Ascension — https://bg3.wiki/wiki/Legendary_Action:_Soul_Ascension",
+    "text_ru": "Рафаил (Raphael), вознесённая дьявольская форма Fiendish Ascension. После атаки на него или союзников может применить Soul Ascension. Количество применений за раунд равно числу столпов душ (Soul Pillars), оставшихся в начале раунда. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F34",
+    "text": "This article is about the passive feature used by Sarevok Anchev. For the version used by Orin, see Legendary Action: Murderous Retort (passive feature, Orin). Legendary Action: Murderous Retort is a passive feature that lets its user use the Legendary Action Murderous Retort to strike back at attackers. Description Once per round, Sarevok can use their Legendary Action to immediately strike back at their attacker. If Deathbringer's Legacy is active, they use Deathbringer's Assault (Sarevok) instead. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Murderous Retort (passive feature, Sarevok) — https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(passive_feature,_Sarevok)",
+    "text_ru": "Саревок Анчев (Sarevok Anchev). Murderous Retort даёт раз за раунд возможность немедленно ударить атакующего в ответ. При действующем Deathbringer's Legacy вместо этого применяется версия Deathbringer's Assault Саревока. Ресурс восстанавливается в начале раунда. У Орин отдельная версия."
+  },
+  {
+    "id": "F35",
+    "text": "Legendary Action: Sanctuary of Loss is a passive feature available to Viconia DeVir on Honour Mode. Description Once per round, Viconia can use a Legendary Action to cast Sanctuary of Loss when an ally is struck. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Sanctuary of Loss — https://bg3.wiki/wiki/Legendary_Action:_Sanctuary_of_Loss",
+    "text_ru": "Викония ДеВир (Viconia DeVir). На «Доблести» раз за раунд при попадании по союзнику может применить легендарное действие Sanctuary of Loss. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F36",
+    "text": "Legendary Action: Heartwrench is a passive feature available to Viconia DeVir on Honour Mode. Description Once per round, Viconia can use a Legendary Action to Heartwrench a Heartform Mapped creature after it strikes her or her allies. Legendary Actions restore at the start of each round.",
+    "source": "BG3 Wiki — Legendary Action: Heartwrench — https://bg3.wiki/wiki/Legendary_Action:_Heartwrench",
+    "text_ru": "Викония ДеВир (Viconia DeVir). На «Доблести» раз за раунд после попадания по ней или союзнику от существа под Heartform Mapped может применить к этому существу легендарное действие Heartwrench. Ресурс восстанавливается в начале раунда."
+  },
+  {
+    "id": "F37",
+    "text": "Leaping Static is a legendary reaction available to the Bernard in Honour mode, which retaliates against attackers with a bolt of lightning that can chain between targets. Description Strike an attacker with lightning, dealing 3d8 Lightning. Three more bolts will leap from the target, electrifying as many as three other characters within 6 m (20 ft).",
+    "source": "BG3 Wiki — Leaping Static — https://bg3.wiki/wiki/Leaping_Static",
+    "text_ru": "Бернард (Bernard). Легендарная реакция Leaping Static отвечает на атаку цепной молнией: нападающий получает 3d8 электрического урона, молния перескакивает ещё на трёх персонажей в пределах 6 м."
+  },
+  {
+    "id": "F38",
+    "text": "Shredding Scales is a legendary reaction available to the Bulette in the Underdark in Honour mode. Once per turn, the bulette can retaliate against attackers by launching lacerating scales all around it. It loses this ability once its Diamond Scales are destroyed by depleting the bulette's starting 100 temporary hit points. Description Expel crystalline scales outward, possibly causing targets to Bleed.",
+    "source": "BG3 Wiki — Shredding Scales — https://bg3.wiki/wiki/Shredding_Scales",
+    "text_ru": "Буллит (Bulette), Подземье. Shredding Scales позволяет в ответ на попадание раз за ход выпустить режущие кристаллические чешуйки вокруг себя, потенциально вызывая кровотечение. После потери всех 100 начальных временных очков здоровья алмазная чешуя разрушается и легендарная реакция становится недоступной."
+  },
+  {
+    "id": "F39",
+    "text": "Galvanise is a legendary action used by Dror Ragzlin in Honour mode. Once per turn, when an ally is attacked, he can grant nearby allies an additional Action on their next turn. Description Bestow all allies within 5 m (17 ft) with an Action Surge they can spend.",
+    "source": "BG3 Wiki — Galvanise — https://bg3.wiki/wiki/Galvanise",
+    "text_ru": "Дрор Разглин (Dror Ragzlin). На «Доблести» когда атакуют союзника, раз за ход действие Galvanise даёт ближайшим союзникам в пределах 5 м Action Surge, дополнительное действие на их следующем ходу."
+  },
+  {
+    "id": "F40",
+    "text": "Adamantine Reverberation is a legendary class action available to Grym in Honour mode. Once per turn when struck by an attack, Grym reverberates, granting 10 temporary hit points and doubled movement speed until the temporary hit points are depleted. Description Grym's form vibrates after being struck, providing 10 temporary hit points and doubling its movement speed while the temporary hit points are present. When the temporary hit points are removed, a shockwave pushing targets back 4 m (13 ft) and dealing 4d8 Thunder will explode outward.",
+    "source": "BG3 Wiki — Adamantine Reverberation — https://bg3.wiki/wiki/Adamantine_Reverberation",
+    "text_ru": "Грим (Grym), страж Адамантиновой кузни. Adamantine Reverberation после попадания даёт 10 временных очков здоровья и удваивает скорость до их потери; описание вводной части указывает раз за ход. Когда временные очки здоровья исчезают, ударная волна наносит 4d8 урона громом и отбрасывает цели на 4 м."
+  },
+  {
+    "id": "F41",
+    "text": "Psionic Visage is a legendary reaction available to Nere in Honour mode. When attacked, Nere can cast Psionic Visage to protect himself from Physical damage with 3 psionic copies of himself. Description Summon 3 psychic copies of yourself to protect you. As long as one of those copies remain, you are Immune to Bludgeoning, Piercing, and Slashing damage. When the caster is struck, a Psionic Visage will Detonate.",
+    "source": "BG3 Wiki — Psionic Visage — https://bg3.wiki/wiki/Psionic_Visage",
+    "text_ru": "Нере (Nere). Реакция Psionic Visage призывает три псионические копии. Пока есть хотя бы одна копия, Нере имеет иммунитет к дробящему, колющему и рубящему урону. При попадании по Нере одна копия взрывается."
+  },
+  {
+    "id": "F42",
+    "text": "Gossamer Tomb is a legendary action available to the Phase Spider Matriarch in Honour mode that lets her entomb a creature attacking her spiderlings once per round, thanks to her passive feature Legendary Action: Gossamer Tomb. Description Entomb a creature that attacks your offspring with an Infested glob of web. Unless removed with Fire or Acid damage, this glob of web will eventually explode, dealing 10d8 Poison to the entombed creature.",
+    "source": "BG3 Wiki — Gossamer Tomb — https://bg3.wiki/wiki/Gossamer_Tomb",
+    "text_ru": "Матриарх фазовых пауков (Phase Spider Matriarch). Gossamer Tomb раз за раунд заключает напавшего на паучат в заражённый ком паутины. Если не уничтожить паутину огнём или кислотой, она взорвётся и нанесёт пленнику 10d8 урона ядом."
+  },
+  {
+    "id": "F43",
+    "text": "Paranoid Dreams When this Spectator is struck, it dreams in fear. After 5 Paranoid Dreams, it will spend a Legendary Action to cast Ocular Nightmare. If the Spectator uses one of its Eye Rays, it loses one Paranoid Dream.",
+    "source": "BG3 Wiki — Paranoid Dreams — https://bg3.wiki/wiki/Paranoid_Dreams_(condition)",
+    "text_ru": "Зритель (Spectator). При попадании он накапливает Paranoid Dreams; после пяти зарядов может применить легендарное действие Ocular Nightmare. Применение одного из обычных лучей глаз уменьшает число зарядов на один."
+  },
+  {
+    "id": "F44",
+    "text": "Hordestrike is a level 4 evocation spell. It is cast as a legendary reaction available to Ketheric Thorm in Honour mode. It cannot be learned by party members. Description Launch a hammer of spectral force at a creature your minions are attacking.",
+    "source": "BG3 Wiki — Hordestrike — https://bg3.wiki/wiki/Hordestrike",
+    "text_ru": "Кетерик Торм (Ketheric Thorm). Hordestrike — заклинание школы воплощения 4-го уровня и легендарная реакция на «Доблести». Запускает молот призрачной силы в существо, которое атакуют его приспешники. Члены отряда изучить заклинание не могут."
+  },
+  {
+    "id": "F45",
+    "text": "Wail of Loss is a level 4 spell. It is a spell automatically cast by Malus Thorm's assistants whenever he reacts with Wail of Loss in Honour mode. It cannot be learned by party members. Description Confuse your foes with a shriek of absence. Pushes targets back by 3 m (10 ft).",
+    "source": "BG3 Wiki — Wail of Loss (Assistant) — https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)",
+    "text_ru": "Малус Торм (Malus Thorm). Wail of Loss — заклинание 4-го уровня, которое помощницы автоматически применяют в ответ на легендарное действие Малуса. Вопль сбивает врагов с толку и отталкиваются на 3 м. Персонажи отряда не могут изучить это заклинание."
+  },
+  {
+    "id": "F46",
+    "text": "Blinding Ambush is a legendary action used by Yurgir when a target marked by Watchful Hunt attacks or casts a spell. It is a melee attack that deals radiant damage and possibly blinds the marked target. Yurgir also has a ranged variant of this attack. Description Try to Blind a Hunted creature before it attacks or casts a spell against you.",
+    "source": "BG3 Wiki — Blinding Ambush (melee) — https://bg3.wiki/wiki/Blinding_Ambush_(melee)",
+    "text_ru": "Юргир (Yurgir). Blinding Ambush применяется к цели, отмеченной Watchful Hunt, когда она атакует или произносит заклинание. Удар ближнего боя наносит урон излучением и потенциально ослепляет; также существует дальнобойный вариант."
+  },
+  {
+    "id": "F47",
+    "text": "Vampiric Swarm is a level 6 conjuration spell. It is cast as a legendary reaction available to Cazador in Honour mode. It cannot be learned by party members. Description Call forth a swarm of vampire bats. Targets are pushed backwards 7 m (23 ft) and may become Swarmed.",
+    "source": "BG3 Wiki — Vampiric Swarm — https://bg3.wiki/wiki/Vampiric_Swarm",
+    "text_ru": "Казадор (Cazador). Vampiric Swarm — заклинание призыва 6-го уровня и легендарная реакция на «Доблести». Призывает рой вампирских летучих мышей, отталкивает цели на 7 м и может наложить состояние Swarmed. Члены отряда изучить его не могут."
+  },
+  {
+    "id": "F48",
+    "text": "Tyrannical Branding is a legendary action available to Enver Gortash in Honour mode. Description Place a Tyrant's Curse on a target.",
+    "source": "BG3 Wiki — Tyrannical Branding — https://bg3.wiki/wiki/Tyrannical_Branding",
+    "text_ru": "Горташ (Enver Gortash). Легендарное действие Tyrannical Branding накладывает на цель проклятие тирана (Tyrant's Curse)."
+  },
+  {
+    "id": "F49",
+    "text": "Tu'narath's Embrace is a legendary action available to Har'rak in Honour mode. She can use this reaction once per round to dispel crowd control effects from an ally. Description Protect an ally that is targeted by an incapacitating condition with an Embrace that also grants 50 temporary hit points.",
+    "source": "BG3 Wiki — Tu'narath's Embrace — https://bg3.wiki/wiki/Tu%27narath%27s_Embrace",
+    "text_ru": "Хар'рак (Har'rak). Tu'narath's Embrace раз за раунд избавляет союзника от эффекта контроля, лишающего дееспособности, и предоставляет 50 временных очков здоровья."
+  },
+  {
+    "id": "F50",
+    "text": "Torrential Undeath is a legendary action available to Mystic Carrion in Honour mode. Description Unleash a barrage of spiritual energy, granting undead Guardian Wraiths while haunting other creatures with Wrathful Spirits.",
+    "source": "BG3 Wiki — Torrential Undeath — https://bg3.wiki/wiki/Torrential_Undeath",
+    "text_ru": "Мистический Падальщик (Mystic Carrion). Легендарное действие Torrential Undeath выпускает поток духовной энергии, даёт нежити Guardian Wraiths и насылает Wrathful Spirits на остальные существа."
+  },
+  {
+    "id": "F51",
+    "text": "Sanguine Lash is a legendary action available to Orin in Honour mode. Once per turn, she can use this reaction to retaliate against nearby attackers with a sweeping slash that hits all enemies in a 180° cone. Description Sweep a warped appendage in front of you that Bleeds targets and knock them back 6ft.",
+    "source": "BG3 Wiki — Sanguine Lash — https://bg3.wiki/wiki/Sanguine_Lash",
+    "text_ru": "Орин (Orin). Sanguine Lash раз за ход отвечает на близкую атаку размашистым ударом по противникам в 180-градусном конусе. Удар вызывает кровотечение и отталкивает цели на 6 футов (около 1,8 м)."
+  },
+  {
+    "id": "F52",
+    "text": "Ptarian Pacifism Affected entity's Strength, Dexterity and Constitution scores have been reduced by 4. It and nearby allies are Pacified. Unless the 50 temporary hit points granted by this effect are removed, when the effect ends, one of Ptaris' Mental Image will appear.",
+    "source": "BG3 Wiki — Ptarian Pacifism — https://bg3.wiki/wiki/Ptarian_Pacifism_(condition)",
+    "text_ru": "Птарис (Ptaris). Ptarian Pacifism снижает силу, ловкость и телосложение на 4, умиротворяет цель и находящихся рядом союзников. Если полученные от эффекта 50 временных очков здоровья сохранятся, после окончания эффекта возникает ментальный образ Птариса."
+  },
+  {
+    "id": "F53",
+    "text": "Sanctuary of Loss is a level 1 enchantment spell. It is cast as a legendary reaction available to Viconia DeVir in Honour mode. It cannot be learned by party members. Description Shield yourself or an ally from harm after they are attacked. This protection will wane when the protected creature attacks. Viconia can still use Heartwrench and keep this protection.",
+    "source": "BG3 Wiki — Sanctuary of Loss — https://bg3.wiki/wiki/Sanctuary_of_Loss",
+    "text_ru": "Викония ДеВир (Viconia DeVir). Sanctuary of Loss — заклинание очарования 1-го уровня, которое защищает её или атакованного союзника от урона. Защита исчезает, когда защищённое существо атакует. Викония может использовать Heartwrench, сохраняя эффект. Члены отряда не могут изучить заклинание."
+  },
+  {
+    "id": "F54",
+    "text": "Ocular Nightmare is a legendary action available to the Spectator in Honour mode that lets it flail around, shooting everything with each of its rays. The spectator can use this action when attacked after accumulating 5 stacks of Paranoid Dreams. Description Possibly Wound, Confuse, Paralyse and Frighten all foes within 20 m (67 ft) with your flailing Eye Rays.",
+    "source": "BG3 Wiki — Ocular Nightmare — https://bg3.wiki/wiki/Ocular_Nightmare",
+    "text_ru": "Зритель (Spectator). Ocular Nightmare на «Доблести» срабатывает при атаке, если накопилось 5 зарядов Paranoid Dreams. Хаотичные лучи глаз поражают врагов в радиусе 20 м и могут ранить, запутать, парализовать или напугать их."
+  },
+  {
+    "id": "F55",
+    "text": "Spectral Aspect This creature has Resistance to Acid, Fire, Lightning, and Thunder damage, and is Immune to Cold and Necrotic damage. Creatures that strike it become Bone Chilled for 2 turns. It cannot be Frightened, Paralysed, Petrified, Restrained or made Prone. It can also Fly while in this ghostly form.",
+    "source": "BG3 Wiki — Spectral Aspect (condition) — https://bg3.wiki/wiki/Spectral_Aspect_(condition)",
+    "text_ru": "Бальтазар (Balthazar), призрачная форма Spectral Aspect. Даёт сопротивление кислоте, огню, электричеству и грому, иммунитет к холоду и некротическому урону. Ударившие его получают Bone Chilled на 2 хода. Нельзя напугать, парализовать, окаменить, сковать или сбить с ног. В форме доступен полёт."
+  },
+  {
+    "id": "F56",
+    "text": "Diamond Scales This creature has 100 temporary hit points. While it has these temporary hit points: It is grounded. Any damage lower than 15 will not affect it. It can use Shredding Scales immediately after being hit for the first time in a round.",
+    "source": "BG3 Wiki — Diamond Scales — https://bg3.wiki/wiki/Diamond_Scales_(condition)",
+    "text_ru": "Буллит (Bulette), алмазная чешуя Diamond Scales. Даёт 100 временных очков здоровья. Пока они сохраняются, существо находится под эффектом Grounded, игнорирует любой урон меньше 15 и может применить Shredding Scales сразу после первого попадания за раунд."
+  },
+  {
+    "id": "F57",
+    "text": "Grasping Appendage is a legendary action used by Malus Thorm in Honour Mode. Unlike most other legendary actions, this is not triggered as a reaction, but rather as a free action on Malus Thorm's turn. This action also does not compete with resources for his other legendary action Wail of Loss. Description Pull a creature 9 m (30 ft) closer.",
+    "source": "BG3 Wiki — Grasping Appendage — https://bg3.wiki/wiki/Grasping_Appendage",
+    "text_ru": "Малус Торм (Malus Thorm). Grasping Appendage — свободное действие в его ход, а не реакция на атаку. Оно не расходует ресурс другого легендарного действия Wail of Loss. Притягивает существо на 9 м."
+  },
+  {
+    "id": "F58",
+    "text": "Soul Ascension is a level 6 evocation spell. It is available to Raphael while he is in his Ascended Fiend form. It creates an area that, while inside, lets his cambions deal Hellfire damage, and causes Necrotic damage to enemies. It cannot be learned by party members. Description Create a column of writhing souls that transforms allied Cambions into Hellfire Cambions and deals 6d10 Necrotic to any non-fiend caught inside. Cambions ascended by this cascade deal Hellfire damage, which ignores Resistance and Immunity to Fire damage.",
+    "source": "BG3 Wiki — Soul Ascension — https://bg3.wiki/wiki/Soul_Ascension",
+    "text_ru": "Рафаил (Raphael), вознесённый дьявол. Soul Ascension — заклинание воплощения 6-го уровня, создающее столб душ. Оно превращает союзных камбионов в адских камбионов, наносящих урон адским огнём (игнорирует сопротивление и иммунитет к обычному огню), и наносит 6d10 некротического урона существам внутри, не являющимся исчадиями. Члены отряда не могут изучить способность."
+  },
+  {
+    "id": "F59",
+    "text": "Heartwrench is a level 4 illusion spell. It is cast as a legendary action available to Viconia DeVir in Honour mode. It cannot be learned by party members. Description Rend a target with a psychic barrage after you or an ally is struck by a Heartform Mapped creature.",
+    "source": "BG3 Wiki — Heartwrench — https://bg3.wiki/wiki/Heartwrench",
+    "text_ru": "Викония ДеВир (Viconia DeVir). Heartwrench — заклинание иллюзии 4-го уровня и легендарная реакция на «Доблести». Поражает цель психической атакой после того, как существо под Heartform Mapped попало по Виконии или её союзнику. Члены отряда не могут изучить заклинание."
+  },
+  {
+    "id": "F60",
+    "text": "Karsite Grip is a level 6 evocation spell. This spell, cast once per round by the Crown of Karsus on Honour Mode, fires a deadly and disoriented force beam between up to four targets. It cannot be learned by party members. Description Crush a creature's being with pure Netherese energy that can fork across to three other targets within 8m.",
+    "source": "BG3 Wiki — Karsite Grip — https://bg3.wiki/wiki/Karsite_Grip",
+    "text_ru": "Корона Карсуса (Crown of Karsus). Karsite Grip — заклинание воплощения 6-го уровня, применяется раз за раунд на «Доблести». Смертоносный луч силовой нетерийской энергии может перескочить на три дополнительные цели в пределах 8 м, поражая до четырёх существ. Члены отряда не могут изучить способность."
+  }
+]

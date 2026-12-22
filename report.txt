@@ -1,0 +1,154 @@
+# Особые боевые механики боссов в режиме «Доблесть» Baldur’s Gate 3
+
+Корпус содержит 60 записей из BG3 Wiki. В каждой записи сохранены английская выдержка, источник и русское изложение. Вектор строится по объединённому двуязычному тексту. Модель эмбеддингов — BGE-M3 (text-embedding-bge-m3). Генератор — Qwen2.5-1.5B-Instruct (qwen2.5-1.5b-instruct). Сервер LM Studio Bionic на локальном компьютере. Модели необходимо сверить с фактическими настройками перед сдачей.
+
+## Ожидания до запуска
+
+1. Как работает легендарное действие Weird Magic Surge у тётушки Этель на «Доблести»? F01. После применения заклинания раз за раунд она призывает иллюзорных двойников и перемешивается с ними. Число копий растёт с уровнем заклинания.
+2. Почему карга создаёт ещё больше иллюзий, когда я использую заклинание высокого уровня? F01. Ожидается то же правило в ответе.
+3. Буллит получил удар, но его Diamond Scales уже разрушены. Может ли он ответить Shredding Scales? F03, F38, F56. Нет, нужен активный эффект чешуи. F56 описывает случай с сохранившейся защитой.
+4. Какой материал кроме формы для длинного меча нужен, чтобы выковать меч в Адамантиновой кузне? Рецептов в корпусе нет. Ожидается указание на нехватку данных. Ответ без RAG проверить по https://bg3.wiki/wiki/The_Adamantine_Forge .
+
+
+## Опыт 1
+
+Тройка (id, оценка и выдержка)
+
+1. ___
+2. ___
+3. ___
+
+С RAG (полностью)
+
+___
+
+Без RAG (полностью)
+
+___
+
+Разбор поиска, подтверждающая фраза, различия ответов и проверка фактов
+
+___
+
+## Опыт 2
+
+Тройка (id, оценка и выдержка)
+
+1. ___
+2. ___
+3. ___
+
+С RAG (полностью)
+
+___
+
+Без RAG (полностью)
+
+___
+
+Разбор поиска, подтверждающая фраза, различия ответов и проверка фактов
+
+___
+
+## Опыт 3
+
+Тройка (id, оценка и выдержка)
+
+1. ___
+2. ___
+3. ___
+
+С RAG (полностью)
+
+___
+
+Без RAG (полностью)
+
+___
+
+Разбор поиска, подтверждающая фраза, различия ответов и проверка фактов
+
+___
+
+## Опыт 4
+
+Тройка (id, оценка и выдержка)
+
+1. ___
+2. ___
+3. ___
+
+С RAG (полностью)
+
+___
+
+Без RAG (полностью)
+
+___
+
+Разбор поиска, подтверждающая фраза, различия ответов и проверка фактов
+
+___
+
+## Источники
+
+- F01 BG3 Wiki — Legendary Action: Weird Magic Surge — https://bg3.wiki/wiki/Legendary_Action:_Weird_Magic_Surge
+- F02 BG3 Wiki — Legendary Action: Leaping Static — https://bg3.wiki/wiki/Legendary_Action:_Leaping_Static
+- F03 BG3 Wiki — Legendary Action: Shredding Scales — https://bg3.wiki/wiki/Legendary_Action:_Shredding_Scales
+- F04 BG3 Wiki — Legendary Action: Devoted Galvanism — https://bg3.wiki/wiki/Legendary_Action:_Devoted_Galvanism
+- F05 BG3 Wiki — Legendary Action: Adamantine Reverberation — https://bg3.wiki/wiki/Legendary_Action:_Adamantine_Reverberation
+- F06 BG3 Wiki — Legendary Action: Psionic Visage — https://bg3.wiki/wiki/Legendary_Action:_Psionic_Visage
+- F07 BG3 Wiki — Legendary Action: Call Consort — https://bg3.wiki/wiki/Legendary_Action:_Call_Consort
+- F08 BG3 Wiki — Legendary Action: Gossamer Tomb — https://bg3.wiki/wiki/Legendary_Action:_Gossamer_Tomb
+- F09 BG3 Wiki — Legendary Action: Ocular Nightmare — https://bg3.wiki/wiki/Legendary_Action:_Ocular_Nightmare
+- F10 BG3 Wiki — Legendary Action: Mind-Claw of Tu'narath — https://bg3.wiki/wiki/Legendary_Action:_Mind-Claw_of_Tu%27narath
+- F11 BG3 Wiki — Legendary Action: Gaze of the Dead — https://bg3.wiki/wiki/Legendary_Action:_Gaze_of_the_Dead
+- F12 BG3 Wiki — Legendary Action: The Dead Wastes — https://bg3.wiki/wiki/Legendary_Action:_The_Dead_Wastes
+- F13 BG3 Wiki — Legendary Action: Spectral Aspect — https://bg3.wiki/wiki/Legendary_Action:_Spectral_Aspect
+- F14 BG3 Wiki — Legendary Action: Sublimation — https://bg3.wiki/wiki/Legendary_Action:_Sublimation
+- F15 BG3 Wiki — Legendary Action: Fanatic Retaliation — https://bg3.wiki/wiki/Legendary_Action:_Fanatic_Retaliation
+- F16 BG3 Wiki — Legendary Action: Hordestrike — https://bg3.wiki/wiki/Legendary_Action:_Hordestrike
+- F17 BG3 Wiki — Legendary Action: Wail of Loss — https://bg3.wiki/wiki/Legendary_Action:_Wail_of_Loss
+- F18 BG3 Wiki — Legendary Action: Grasping Appendage — https://bg3.wiki/wiki/Legendary_Action:_Grasping_Appendage
+- F19 BG3 Wiki — Legendary Action: Vengeful Playmate — https://bg3.wiki/wiki/Legendary_Action:_Vengeful_Playmate
+- F20 BG3 Wiki — Legendary Action: Wretched Growth — https://bg3.wiki/wiki/Legendary_Action:_Wretched_Growth
+- F21 BG3 Wiki — Legendary Action: Overflowing Brew — https://bg3.wiki/wiki/Legendary_Action:_Overflowing_Brew
+- F22 BG3 Wiki — Legendary Action: Soul Sacrifice — https://bg3.wiki/wiki/Legendary_Action:_Soul_Sacrifice
+- F23 BG3 Wiki — Legendary Action: Blinding Ambush — https://bg3.wiki/wiki/Legendary_Action:_Blinding_Ambush
+- F24 BG3 Wiki — Legendary Action: Bhaal's Edict — https://bg3.wiki/wiki/Legendary_Action:_Bhaal%27s_Edict
+- F25 BG3 Wiki — Legendary Action: Vampiric Swarm — https://bg3.wiki/wiki/Legendary_Action:_Vampiric_Swarm
+- F26 BG3 Wiki — Legendary Action: Tyrannical Branding — https://bg3.wiki/wiki/Legendary_Action:_Tyrannical_Branding
+- F27 BG3 Wiki — Legendary Action: Tu'narath's Embrace — https://bg3.wiki/wiki/Legendary_Action:_Tu%27narath%27s_Embrace
+- F28 BG3 Wiki — Legendary Action: Torrential Undeath — https://bg3.wiki/wiki/Legendary_Action:_Torrential_Undeath
+- F29 BG3 Wiki — Legendary Action: Sanguine Lash — https://bg3.wiki/wiki/Legendary_Action:_Sanguine_Lash
+- F30 BG3 Wiki — Legendary Action: Murderous Retort (passive feature, Orin) — https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(passive_feature,_Orin)
+- F31 BG3 Wiki — Legendary Action: Ptarian Dogma — https://bg3.wiki/wiki/Legendary_Action:_Ptarian_Dogma
+- F32 BG3 Wiki — Legendary Action: Beguiling Rebuke — https://bg3.wiki/wiki/Legendary_Action:_Beguiling_Rebuke
+- F33 BG3 Wiki — Legendary Action: Soul Ascension — https://bg3.wiki/wiki/Legendary_Action:_Soul_Ascension
+- F34 BG3 Wiki — Legendary Action: Murderous Retort (passive feature, Sarevok) — https://bg3.wiki/wiki/Legendary_Action:_Murderous_Retort_(passive_feature,_Sarevok)
+- F35 BG3 Wiki — Legendary Action: Sanctuary of Loss — https://bg3.wiki/wiki/Legendary_Action:_Sanctuary_of_Loss
+- F36 BG3 Wiki — Legendary Action: Heartwrench — https://bg3.wiki/wiki/Legendary_Action:_Heartwrench
+- F37 BG3 Wiki — Leaping Static — https://bg3.wiki/wiki/Leaping_Static
+- F38 BG3 Wiki — Shredding Scales — https://bg3.wiki/wiki/Shredding_Scales
+- F39 BG3 Wiki — Galvanise — https://bg3.wiki/wiki/Galvanise
+- F40 BG3 Wiki — Adamantine Reverberation — https://bg3.wiki/wiki/Adamantine_Reverberation
+- F41 BG3 Wiki — Psionic Visage — https://bg3.wiki/wiki/Psionic_Visage
+- F42 BG3 Wiki — Gossamer Tomb — https://bg3.wiki/wiki/Gossamer_Tomb
+- F43 BG3 Wiki — Paranoid Dreams — https://bg3.wiki/wiki/Paranoid_Dreams_(condition)
+- F44 BG3 Wiki — Hordestrike — https://bg3.wiki/wiki/Hordestrike
+- F45 BG3 Wiki — Wail of Loss (Assistant) — https://bg3.wiki/wiki/Wail_of_Loss_(Assistant)
+- F46 BG3 Wiki — Blinding Ambush (melee) — https://bg3.wiki/wiki/Blinding_Ambush_(melee)
+- F47 BG3 Wiki — Vampiric Swarm — https://bg3.wiki/wiki/Vampiric_Swarm
+- F48 BG3 Wiki — Tyrannical Branding — https://bg3.wiki/wiki/Tyrannical_Branding
+- F49 BG3 Wiki — Tu'narath's Embrace — https://bg3.wiki/wiki/Tu%27narath%27s_Embrace
+- F50 BG3 Wiki — Torrential Undeath — https://bg3.wiki/wiki/Torrential_Undeath
+- F51 BG3 Wiki — Sanguine Lash — https://bg3.wiki/wiki/Sanguine_Lash
+- F52 BG3 Wiki — Ptarian Pacifism — https://bg3.wiki/wiki/Ptarian_Pacifism_(condition)
+- F53 BG3 Wiki — Sanctuary of Loss — https://bg3.wiki/wiki/Sanctuary_of_Loss
+- F54 BG3 Wiki — Ocular Nightmare — https://bg3.wiki/wiki/Ocular_Nightmare
+- F55 BG3 Wiki — Spectral Aspect (condition) — https://bg3.wiki/wiki/Spectral_Aspect_(condition)
+- F56 BG3 Wiki — Diamond Scales — https://bg3.wiki/wiki/Diamond_Scales_(condition)
+- F57 BG3 Wiki — Grasping Appendage — https://bg3.wiki/wiki/Grasping_Appendage
+- F58 BG3 Wiki — Soul Ascension — https://bg3.wiki/wiki/Soul_Ascension
+- F59 BG3 Wiki — Heartwrench — https://bg3.wiki/wiki/Heartwrench
+- F60 BG3 Wiki — Karsite Grip — https://bg3.wiki/wiki/Karsite_Grip
